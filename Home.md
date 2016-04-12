@@ -19,5 +19,6 @@ The app needs to:
 * React Native for the mobile app, both iOS and Android platforms are supported
 * NodeJS for the server side
 * Flickr API for photo storage
+* Heroku Cloud Platform for server deployment
 
 More info, and steps on integrating the needed features is coming soon...
