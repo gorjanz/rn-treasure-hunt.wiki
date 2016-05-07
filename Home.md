@@ -21,4 +21,7 @@ The app needs to:
 * Flickr API for photo storage
 * Heroku Cloud Platform for server deployment
 
+## Explanations of API integrations
+[Linking CameraRoll API to the iOS project](https://github.com/gorjanz/rn-treasure-hunt/wiki/Linking-the-CameraRoll-API-to-the-iOS-project)
+
 More info, and steps on integrating the needed features is coming soon...
