@@ -23,5 +23,6 @@ The app needs to:
 
 ## Explanations of API integrations
 [Linking CameraRoll API to the iOS project](https://github.com/gorjanz/rn-treasure-hunt/wiki/Linking-the-CameraRoll-API-to-the-iOS-project)
+[Integration of Taking / Choosing a Photo](https://github.com/gorjanz/rn-treasure-hunt/wiki/Integration-of-Taking-or-Choosing-a-Photo)
 
 More info, and steps on integrating the needed features is coming soon...
